@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Breakfast Burrito on King Street, Charleston | Where to Get One</title>
+  <meta name="description" content="Looking for a breakfast burrito on King Street in Charleston? Here's what's inside the one worth ordering, when to go, and other King Street morning stops." />
+  <link rel="canonical" href="https://www.downtowncharlestoncoffeeshops.com/breakfast-burrito-king-street.html" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <style>
+    :root {
+      --cream: #f9f4ee;
+      --espresso: #2c1a0e;
+      --roast: #5c3317;
+      --gold: #c9963a;
+      --light-roast: #e8d9c5;
+      --sage: #7a8c6e;
+      --warm-white: #fffdf9;
+    }
+    body { font-family: 'Lato', sans-serif; background-color: var(--cream); color: var(--espresso); font-weight: 300; }
+
+    /* NAV */
+    .topnav { background-color: var(--espresso); border-bottom: 1px solid rgba(255,255,255,0.06); padding: 0.6rem 0; }
+    .topnav .nav-link { color: rgba(255,255,255,0.65) !important; font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.3rem 0.9rem !important; transition: color 0.2s; }
+    .topnav .nav-link:hover { color: var(--gold) !important; }
+    .topnav .brand { font-family: 'Playfair Display', serif; color: #fff; font-size: 1.05rem; text-decoration: none; }
+
+    /* BREADCRUMB */
+    .crumbs { font-size: 0.75rem; color: #8a7060; padding: 1rem 0 0; }
+    .crumbs a { color: var(--roast); text-decoration: none; }
+    .crumbs a:hover { color: var(--gold); }
+
+    /* PAGE HEADER */
+    .page-header {
+      background-color: var(--espresso);
+      background-image: radial-gradient(ellipse at 80% 30%, rgba(201,150,58,0.13) 0%, transparent 55%),
+                        radial-gradient(ellipse at 15% 75%, rgba(92,51,23,0.55) 0%, transparent 55%);
+      padding: 75px 0 65px;
+      text-align: center;
+    }
+    .page-header .eyebrow { font-size: 0.72rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; }
+    .page-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 3.2rem); color: #fff; margin-bottom: 0.8rem; line-height: 1.2; }
+    .page-header .sub { color: rgba(255,255,255,0.6); font-size: 0.95rem; max-width: 540px; margin: 0 auto; line-height: 1.7; }
+
+    /* SECTION LABELS */
+    .section-eyebrow { font-size: 0.72rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
+    .section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.5rem, 3vw, 2.1rem); color: var(--espresso); margin-bottom: 0.5rem; }
+
+    /* INTRO */
+    .intro { padding: 40px 0 30px; }
+    .intro .prose { font-size: 1rem; line-height: 1.85; color: #4e3b2b; max-width: 680px; }
+    .pull-quote {
+      border-left: 3px solid var(--gold);
+      padding: 0.75rem 0 0.75rem 1.3rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.12rem;
+      color: var(--roast);
+      font-style: italic;
+      margin: 1.4rem 0 1.5rem;
+    }
+
+    /* FEATURED BLOCK */
+    .sp-featured {
+      background: var(--espresso);
+      border-radius: 16px;
+      padding: 2rem 2.2rem 1.8rem;
+      color: #fff;
+      position: relative;
+      margin-bottom: 3rem;
+    }
+    .sp-featured::before {
+      content: 'OUR PICK FOR A BREAKFAST BURRITO';
+      position: absolute;
+      top: -13px; left: 24px;
+      background: var(--gold);
+      color: var(--espresso);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      padding: 0.22rem 0.75rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+    .sp-featured .sp-name { font-family: 'Playfair Display', serif; font-size: 1.75rem; color: #fff; margin-bottom: 0.15rem; }
+    .sp-featured .sp-addr { font-size: 0.8rem; color: rgba(255,255,255,0.5); margin-bottom: 1rem; }
+    .sp-featured .sp-addr i { color: var(--gold); margin-right: 0.25rem; }
+    .sp-featured .sp-intro { font-size: 0.95rem; color: rgba(255,255,255,0.75); line-height: 1.78; margin-bottom: 1.4rem; max-width: 680px; }
+
+    .menu-label { font-size: 0.7rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.9rem; }
+    .menu-bullets { list-style: none; padding: 0; margin: 0 0 1.4rem; }
+    .menu-bullets li {
+      display: flex; gap: 0.75rem; align-items: flex-start;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      font-size: 0.9rem; color: rgba(255,255,255,0.8); line-height: 1.65;
+    }
+    .menu-bullets li:last-child { border-bottom: none; }
+    .menu-bullets li .dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; flex-shrink: 0; margin-top: 0.55rem; }
+    .menu-bullets li strong { color: #fff; font-weight: 700; display: block; margin-bottom: 0.1rem; }
+
+    .sp-tags .tag {
+      display: inline-block;
+      background: rgba(201,150,58,0.15); color: var(--gold);
+      border: 1px solid rgba(201,150,58,0.3);
+      font-size: 0.71rem; border-radius: 50px;
+      padding: 0.2rem 0.65rem; margin-right: 0.3rem; margin-bottom: 0.3rem;
+    }
+    .sp-visit-btn {
+      display: inline-block; margin-top: 1rem;
+      padding: 0.55rem 1.5rem; border-radius: 50px;
+      background: var(--gold); color: var(--espresso);
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      text-decoration: none; transition: opacity 0.2s;
+    }
+    .sp-visit-btn:hover { opacity: 0.82; }
+    .sp-hours {
+      margin-top: 1.2rem; padding-top: 1.1rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      font-size: 0.8rem; color: rgba(255,255,255,0.45);
+      display: flex; flex-wrap: wrap; gap: 1.2rem;
+    }
+    .sp-hours span strong { display: block; color: rgba(255,255,255,0.8); font-size: 0.88rem; }
+
+    /* TIPS */
+    .tips { padding: 0 0 40px; }
+    .tip-card {
+      background: var(--warm-white);
+      border: 1px solid rgba(92,51,23,0.1);
+      border-radius: 12px;
+      padding: 1.3rem 1.4rem;
+      height: 100%;
+    }
+    .tip-card i { color: var(--gold); font-size: 1.3rem; }
+    .tip-card h4 { font-family: 'Playfair Display', serif; font-size: 1.05rem; margin: 0.5rem 0 0.4rem; }
+    .tip-card p { font-size: 0.88rem; color: #4e3b2b; line-height: 1.7; margin: 0; }
+
+    /* OTHER SPOTS LIST */
+    .breakfast-list { padding: 0 0 40px; }
+    .b-item { display: flex; gap: 1.1rem; align-items: flex-start; padding: 1.4rem 0; border-bottom: 1px solid rgba(92,51,23,0.1); }
+    .b-item:last-child { border-bottom: none; }
+    .b-dot { width: 10px; height: 10px; background: var(--gold); border-radius: 50%; margin-top: 0.52rem; flex-shrink: 0; }
+    .b-item h5 { font-family: 'Playfair Display', serif; font-size: 1.12rem; color: var(--espresso); margin-bottom: 0.15rem; }
+    .b-item .addr { font-size: 0.78rem; color: #8a7060; margin-bottom: 0.55rem; }
+    .b-item .addr i { color: var(--sage); margin-right: 0.25rem; }
+    .b-item p { font-size: 0.92rem; color: #4e3b2b; line-height: 1.75; margin-bottom: 0.6rem; }
+    .b-item .tag {
+      display: inline-block; background: var(--light-roast); color: var(--roast);
+      font-size: 0.71rem; border-radius: 4px; padding: 0.18rem 0.55rem;
+      margin-right: 0.3rem; margin-bottom: 0.3rem;
+    }
+
+    /* BACK-LINK BLOCK */
+    .more-guide { padding: 0 0 70px; }
+    .more-guide .box {
+      border-top: 2px solid var(--gold);
+      padding-top: 1.4rem;
+      font-size: 0.95rem; line-height: 1.8; color: #4e3b2b;
+    }
+    .more-guide a { color: var(--roast); font-weight: 700; }
+    .more-guide a:hover { color: var(--gold); }
+
+    /* FOOTER */
+    footer { background: var(--espresso); border-top: 1px solid rgba(255,255,255,0.06); padding: 35px 0 25px; color: rgba(255,255,255,0.45); font-size: 0.82rem; }
+    footer .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: #fff; margin-bottom: 0.25rem; }
+    footer a { color: rgba(255,255,255,0.45); text-decoration: none; }
+    footer a:hover { color: var(--gold); }
+    footer hr { border-color: rgba(255,255,255,0.08); margin: 1.2rem 0; }
+
+    @media(max-width: 576px) {
+      .sp-featured { padding: 1.6rem 1.3rem 1.4rem; }
+      .sp-hours { gap: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="topnav">
+    <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <a href="index.html" class="brand">☕ Downtown CHS Coffee</a>
+      <ul class="nav">
+        <li><a class="nav-link" href="index.html#directory">Coffee Directory</a></li>
+        <li><a class="nav-link" href="breakfast.html">Breakfast</a></li>
+        <li><a class="nav-link" href="desserts.html">Desserts</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <p class="eyebrow">King Street · Charleston, SC</p>
+    <h1>The Breakfast Burrito<br /><em style="color:var(--gold);">on King Street</em></h1>
+    <p class="sub">One burrito, done right. Here's what's in it, when to show up, and what to pair it with, plus a few other King Street morning stops.</p>
+  </div>
+
+  <!-- BREADCRUMB -->
+  <div class="container" style="max-width: 780px;">
+    <div class="crumbs"><a href="index.html">Home</a> / <a href="breakfast.html">Breakfast</a> / Breakfast Burrito on King Street</div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <div class="container" style="max-width: 780px;">
+      <div class="prose">
+        <p>King Street is a walking street. People are shopping, heading to class, or cutting between Marion Square and the lower end of the peninsula. A breakfast burrito suits that kind of morning. It's one hand, one wrapper, and a full meal that holds up for a few blocks.</p>
+        <div class="pull-quote">"A good breakfast burrito is all about balance: crispy outside, nothing soggy inside, and a sauce that ties it together."</div>
+        <p>This page isn't a general breakfast roundup. It's about one order: the breakfast burrito on King Street we'd send you to first, and exactly what you're getting when you order it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section style="padding: 0 0 20px;">
+    <div class="container" style="max-width: 780px;">
+
+      <p class="section-eyebrow">The Burrito</p>
+      <h2 class="section-title mb-4">Sweet Palm's Breakfast Burrito</h2>
+
+      <div class="sp-featured">
+        <h3 class="sp-name">Sweet Palm Coffee &amp; Food</h3>
+        <div class="sp-addr"><i class="bi bi-geo-alt-fill"></i>471 King St, Charleston, SC</div>
+
+        <p class="sp-intro">Sweet Palm Coffee &amp; Food, from chef Jonathan Roth, runs its kitchen with the same attention as its espresso bar. That's why the breakfast burrito here doesn't taste like a coffee shop's microwave backup. Each one is made to order, grilled until the tortilla crisps, and served fast enough to eat on the walk. If you only have time for one breakfast burrito on King Street, get this one.</p>
+
+        <p class="menu-label">What's Inside</p>
+        <ul class="menu-bullets">
+          <li><span class="dot"></span><span><strong>Scrambled Eggs</strong>The base of the burrito, cooked fresh for each order.</span></li>
+          <li><span class="dot"></span><span><strong>Crispy Breakfast Potatoes</strong>For texture and staying power. This is what turns it from a snack into a meal.</span></li>
+          <li><span class="dot"></span><span><strong>Roasted Peppers &amp; Caramelized Onions</strong>Sweet, soft, and a little smoky.</span></li>
+          <li><span class="dot"></span><span><strong>Sharp Carolina Cheddar</strong>Melts into everything once the burrito hits the grill.</span></li>
+          <li><span class="dot"></span><span><strong>Fresh Arugula</strong>A peppery bite that keeps it from feeling heavy.</span></li>
+          <li><span class="dot"></span><span><strong>House AM Sauce</strong>The signature element that ties the whole burrito together.</span></li>
+          <li><span class="dot"></span><span><strong>Grilled Tortilla, or Go Low-Carb</strong>Wrapped and grilled crispy. A zero-net-carb wrap is available for +$1.</span></li>
+        </ul>
+
+        <div class="sp-tags">
+          <span class="tag">Breakfast Burrito</span>
+          <span class="tag">King Street</span>
+          <span class="tag">Made to Order</span>
+          <span class="tag">Low-Carb Wrap Option</span>
+          <span class="tag">Order Online</span>
+        </div>
+
+        <div>
+          <a href="https://www.sweetpalmcoffee.com" target="_blank" rel="noopener" class="sp-visit-btn"><i class="bi bi-arrow-up-right-square me-1"></i>Visit sweetpalmcoffee.com</a>
+        </div>
+
+        <div class="sp-hours">
+          <span><strong>Mon – Thu</strong>8:00 am – 4:00 pm</span>
+          <span><strong>Fri – Sat</strong>7:00 am – 5:00 pm</span>
+          <span><strong>Sunday</strong>7:00 am – 5:00 pm</span>
+          <span><strong>Online Order</strong>Available via Toast &amp; Uber Eats</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section class="tips">
+    <div class="container" style="max-width: 780px;">
+      <p class="section-eyebrow">Before You Go</p>
+      <h2 class="section-title mb-4">Ordering Tips</h2>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="tip-card">
+            <i class="bi bi-clock"></i>
+            <h4>Go Early on Weekends</h4>
+            <p>Saturday and Sunday mornings get busy on King Street. Doors open at 7am Friday through Sunday, and that first hour is the easiest time to get in and out.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="tip-card">
+            <i class="bi bi-phone"></i>
+            <h4>Order Ahead</h4>
+            <p>If you're on a schedule, order through Toast so the burrito is ready when you walk in. Uber Eats works if you're staying nearby.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="tip-card">
+            <i class="bi bi-cup-hot"></i>
+            <h4>Pair It Right</h4>
+            <p>The burrito is savory and rich, so an iced espresso drink or a straight coffee from the bar balances it. Grab a cinnamon roll too if they haven't sold out.</p>
+          </div>
+        </div>
+      </div>
+      <p style="font-size:0.9rem; color:#7a6050; margin-top:1.4rem;">Rather eat it with a fork? The <strong>Breakfast Bowl</strong> has the same eggs, potatoes, peppers, onions, cheddar, arugula, and AM sauce, served unwrapped.</p>
+    </div>
+  </section>
+
+  <!-- OTHER KING STREET STOPS -->
+  <section class="breakfast-list">
+    <div class="container" style="max-width: 780px;">
+
+      <p class="section-eyebrow">Nearby</p>
+      <h2 class="section-title mb-1">Other King Street Morning Stops</h2>
+      <p style="font-size:0.9rem; color:#7a6050; margin-bottom:2rem;">For when you're already on King and want something different.</p>
+
+      <div class="b-item">
+        <div class="b-dot"></div>
+        <div>
+          <h5>The Harbinger</h5>
+          <div class="addr"><i class="bi bi-geo-alt-fill"></i>1107 King St, Upper King</div>
+          <p>A women-owned scratch kitchen at the north end of King. It's worth the walk for hand-rolled bagels and a cold brew that locals rate highly. There's also a patio out back when the weather cooperates.</p>
+          <span class="tag">Upper King</span>
+          <span class="tag">Bagels</span>
+          <span class="tag">Cold Brew</span>
+        </div>
+      </div>
+
+      <div class="b-item">
+        <div class="b-dot"></div>
+        <div>
+          <h5>Millers All Day</h5>
+          <div class="addr"><i class="bi bi-geo-alt-fill"></i>King St, Downtown</div>
+          <p>The King Street pick for a full table-service morning. Go here for biscuits and a plated Southern breakfast when you'd rather sit than walk.</p>
+          <span class="tag">Sit-Down</span>
+          <span class="tag">Southern Breakfast</span>
+        </div>
+      </div>
+
+      <div class="b-item">
+        <div class="b-dot"></div>
+        <div>
+          <h5>Harken Cafe &amp; Bakery</h5>
+          <div class="addr"><i class="bi bi-geo-alt-fill"></i>62 Queen St, a short walk off King</div>
+          <p>Just off King in the French Quarter, and another spot locals order a breakfast burrito from, usually with a seasonal latte.</p>
+          <span class="tag">French Quarter</span>
+          <span class="tag">Seasonal Latte</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BACK TO MAIN GUIDE -->
+  <section class="more-guide">
+    <div class="container" style="max-width: 780px;">
+      <div class="box">
+        Want more than a burrito? Our full <a href="breakfast.html">downtown Charleston breakfast guide</a> covers pastries, sit-down brunch, and hidden-gem bakeries across the peninsula.
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-brand">Downtown Charleston Coffee Shops</div>
+      <p>An independent guide to the best cafés, breakfast spots, and sweet treats on the Charleston peninsula.</p>
+      <hr />
+      <div class="d-flex flex-wrap justify-content-between gap-2" style="font-size:0.78rem;">
+        <span>© 2025 downtowncharlestoncoffeeshops.com</span>
+        <span>
+          <a href="index.html">Home</a> ·
+          <a href="breakfast.html">Breakfast</a> ·
+          <a href="desserts.html">Desserts</a> ·
+          <a href="about.html">About</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
